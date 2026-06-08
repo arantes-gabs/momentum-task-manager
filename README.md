@@ -34,19 +34,9 @@ O projeto permite criar, listar, filtrar, concluir, editar e excluir tarefas, co
 - Hooks nativos do React
 - localStorage
 
-## Como instalar
+## Link
 
-```bash
-npm install
-```
-
-## Como rodar
-
-```bash
-npm run dev
-```
-
-Depois acesse a URL exibida pelo Vite no terminal.
+https://usemomentum.vercel.app/
 
 ## Scripts
 
@@ -88,3 +78,10 @@ type Task = {
 As tarefas e o nome do perfil são salvos no navegador usando `localStorage`.
 
 Não há backend, API externa, Redux, Zustand ou React Query.
+
+## Screenshot 
+
+Print mostrando todas as features de tasks
+
+<img width="1689" height="1334" alt="image" src="https://github.com/user-attachments/assets/55b6fddd-16d0-412d-a4db-f9a645e7b21b" />
+
